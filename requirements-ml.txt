@@ -1,0 +1,2 @@
+# Optional ML dependency, verified in the development environment.
+scikit-learn==1.8.0

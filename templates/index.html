@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MIZAN | Payment Intelligence</title><link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="logo">M</span><div>MIZAN <small>FINTECH INTELLIGENCE</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav">
+    <button data-view="overview" class="active">◫ &nbsp; Overview</button>
+    <button data-view="transactions">≡ &nbsp; Transactions</button>
+    <button data-view="risk">◇ &nbsp; Risk intelligence</button>
+    <button data-view="anomalies">◎ &nbsp; Anomaly laboratory</button>
+    <button data-view="forecast">↗ &nbsp; Liquidity forecast</button>
+    <button data-view="reconciliation">⇄ &nbsp; Reconciliation</button>
+    <button data-view="economics">◈ &nbsp; Payment economics</button>
+    <button data-view="budget">▤ &nbsp; Budgets</button>
+    <button data-view="cases">◉ &nbsp; Review cases</button>
+    <button data-view="quality">✓ &nbsp; Data governance</button>
+    <button data-view="import">＋ &nbsp; Data workspace</button>
+  </nav>
+  <div class="sidebar-bottom"><span class="dot"></span> Local research environment<br><small>No live bank connection</small></div>
+</aside>
+<main>
+<header><div><p class="eyebrow">MIZAN / FINANCIAL OPERATIONS</p><h1 id="title">Overview</h1><p id="subtitle">Your cash movement, payments and operational signals.</p></div><div class="tag">SAR · UTC · LOCAL</div></header>
+<section class="filters" id="filters">
+  <label>Account<select id="account"><option value="">All accounts</option></select></label>
+  <label>From<input id="start" type="date"></label><label>To<input id="end" type="date"></label>
+  <button class="secondary" id="apply">Apply filters</button><button class="ghost" id="clear">Reset</button>
+</section>
+<div id="notice" role="status" aria-live="polite"></div>
+<div id="content" aria-live="polite"></div>
+<footer>MIZAN v1.0 · Research prototype · All monetary figures in SAR unless noted. Net movement is not profit or verified bank balance.</footer>
+</main>
+</body></html>

@@ -1,0 +1,19 @@
+{
+  "count": 2881,
+  "unique_ids": 2881,
+  "currencies": [
+    "SAR"
+  ],
+  "ledger": {
+    "valid": true,
+    "legs": 5452,
+    "net_minor": 0,
+    "invalid_ids": []
+  },
+  "audit": {
+    "valid": true,
+    "checked": 2,
+    "head": "504b8170a6eeddd5156ea1a51f8f62aa5e34fb3249e0dde08fa1c678ab22416b"
+  },
+  "note": "Accepted records only. This is not verification of source authenticity."
+}

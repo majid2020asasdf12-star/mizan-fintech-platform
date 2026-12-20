@@ -1,0 +1,30 @@
+{
+  "dataset": "deterministic synthetic transactions, seed 42",
+  "total": 2881,
+  "holdout": 865,
+  "rule": {
+    "threshold": 60,
+    "evaluated": 865,
+    "tp": 18,
+    "fp": 0,
+    "tn": 838,
+    "fn": 9,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "f1": 0.8,
+    "false_positive_rate": 0.0
+  },
+  "ml": {
+    "threshold": 97,
+    "evaluated": 865,
+    "tp": 27,
+    "fp": 21,
+    "tn": 817,
+    "fn": 0,
+    "precision": 0.5625,
+    "recall": 1.0,
+    "f1": 0.72,
+    "false_positive_rate": 0.025059665871121718
+  },
+  "warning": "Injected patterns are illustrative; metrics cannot establish real-world fraud performance."
+}
