@@ -14,6 +14,8 @@
 
 > Built with the help of AI tools. I reviewed the code, ran the tests and checked the numbers myself.
 
+**Portfolio:** https://majidfintech.github.io
+
 ---
 
 ## Details
